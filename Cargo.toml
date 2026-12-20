@@ -1,0 +1,12 @@
+[package]
+name = "libtess"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.82"
+description = "Rust port of the SGI GLU tessellator: polygon triangulation with self-intersections, holes, and winding rules"
+license = "SGI-B-2.0"
+readme = "README.md"
+repository = "https://github.com/countertype/libtess-rs"
+keywords = ["tessellate", "triangulate", "polygon", "glu", "libtess"]
+categories = ["algorithms", "graphics"]
+include = ["src/**", "README.md", "LICENSE", "Cargo.toml"]

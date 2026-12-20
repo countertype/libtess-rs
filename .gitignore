@@ -1,0 +1,5 @@
+/target/
+/bench/target/
+# A library does not pin its dependencies (it has none)
+/Cargo.lock
+.DS_Store
